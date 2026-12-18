@@ -5,7 +5,7 @@ Ruta local del proyecto:
 C:\Users\RBENITEZ\OneDrive\Documentos\Proyectos\Pagina_Web
 
 Archivo de logotipo en repositorio:
-LOGODGM.png en la raiz del repositorio (cabecera en Opción B: logo protagonista sin texto redundante).
+LOGODGM.png en la raiz del repositorio (alto completo de la barra, Opcion B).
 
 Servicios incluidos:
 - Agenciamiento Aduanal
